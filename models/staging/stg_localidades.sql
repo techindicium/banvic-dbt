@@ -6,9 +6,9 @@ with localidade AS (
 ),
 
 localidade_final AS (
-    select COD_LOCALIDADE AS PK_LOCALIDADE
-        , cast(CIDADE AS String) AS CIDADE
-        , cast(UF AS String) AS UF
+    select COD_LOCALIDADE AS pk_localidade
+        , cast(CIDADE AS String) AS cidade
+        , cast(UF AS String) AS uf
         from localidade
 )
 
