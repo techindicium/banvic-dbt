@@ -1,0 +1,23 @@
+
+sources:
+
+  - name: erp
+    database: dev
+    schema: erp_banvic
+    
+    tables:
+      - name: agencias
+
+      - name: clientes
+
+      - name: colaborador_agencia
+
+      - name: colaboradores
+
+      - name: contas
+
+      - name: localidades
+
+      - name: propostas_credito
+
+      - name: transacoes
