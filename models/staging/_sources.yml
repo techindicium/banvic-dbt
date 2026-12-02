@@ -2,22 +2,57 @@
 sources:
 
   - name: erp
+    description: fontes de dados da banvic erp com dados de clientes, colaboradores, agências e localidades.
     database: dev
     schema: erp_banvic
     
     tables:
       - name: agencias
-
+        description: tabela de agencias da banvic.
+        columns:
+          - name: COD_AGENCIA
+            description: chave primária da tabela
+            data_tests:
+              - unique
+              - not_null
+              
       - name: clientes
+        description: tabela de clientes da banvic.
+        columns:
+          - name: cod_cliente
+            description: chave primária da tabela clientes
+            data_tests:
+              - unique
+              - not_null              
 
       - name: colaborador_agencia
+        description: tabela de colaboradores da banvic.
 
       - name: colaboradores
+        description: tabela de colaboradores da banvic.
+        columns:
+          - name: COD_COLABORADOR
+            description: chave primária da tabela colaboradores
+            data_tests:
+              - unique
+              - not_null
+              
 
       - name: contas
+        description: tabela de contas da banvic.
 
       - name: localidades
+        description: tabela de localidades da banvic.
+        columns:
+          - name: COD_LOCALIDADE
+            description: chave primária da tabela localidades
+            data_tests:
+              - unique
+              - not_null
+              
 
       - name: propostas_credito
+        description: tabela de propostas de credito da banvic.
 
       - name: transacoes
+        description: tabela de transações de credito da banvic.
