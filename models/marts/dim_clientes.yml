@@ -1,0 +1,10 @@
+models:
+  - name: dim_clientes
+    description: tabela dimensão clientes
+    columns:
+      - name: pk_cliente
+        description: chave primária da tabela clientes
+        data_tests:
+        - not_null
+        - unique
+      
